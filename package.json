@@ -1,0 +1,14 @@
+{
+  "name": "norineats",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:miniapp": "npm --workspace @norineats/miniapp run dev",
+    "dev:admin": "npm --workspace @norineats/admin run dev",
+    "build": "npm --workspaces run build",
+    "lint": "npm --workspaces run lint"
+  }
+}
+

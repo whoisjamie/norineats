@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.local
+node_modules/
+dist/
+build/
+.gradle/
+out/
+*.log
+*.iml
+.idea/
+.vscode/
+coverage/
+*.tsbuildinfo
+infra/postgres-data/
